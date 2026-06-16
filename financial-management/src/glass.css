@@ -1,0 +1,213 @@
+/* Base background */body, .container {  background: #0074D9 !important; /* A modern blue shade */  color: #f3f3f3;  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;  min-height: 100vh;}/* Glassmorphic card/container *//* Colored Card for Main Components */.colored-card {  background: #e3edfa !important;         /* Soft blue */  border: 2px solid #2563eb !important;   /* Blue border */  border-radius: 18px;  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.10);  padding: 2rem;  margin-bottom: 2rem;  transition: box-shadow 0.2s;}/* Glassmorphism Card */.glass-card {  background: rgba(227, 237, 250, 0.85);  border-radius: 18px;  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);  backdrop-filter: blur(12px);  -webkit-backdrop-filter: blur(12px);  border: 1.5px solid rgba(37, 99, 235, 0.18);  padding: 2rem;  margin-bottom: 2rem;  transition: box-shadow 0.2s, background 0.2s, color 0.2s;  color: #181818;}/* Nav Buttons */.nav-btn, .btn-nav {  background: #2563eb !important;  color: #fff !important;  border-radius: 12px !important;  border: none !important;  font-weight: 700;  margin: 0 0.2rem;  padding: 0.6rem 2.2rem;  box-shadow: 0 2px 8px rgba(31, 38, 135, 0.08);  font-size: 1.1rem;  transition: background 0.2s;  text-decoration: underline;}.nav-btn.logout {  background: #fa5252 !important;  color: #fff !important;  text-decoration: none;}/* Dashboard button special style */.nav-btn.dashboard {  background: #fff !important;   /* White */  color: #222 !important;  font-size: 1.3rem !important;  /* Larger size */  font-weight: 700;  padding: 0.7rem 2.5rem !important;}/* Inputs */.form-control, .form-select, .glass-input {  border-radius: 10px !important;  background: rgba(24,24,24,0.85) !important;  border: 1px solid #222 !important;  color: #f3f3f3 !important;  box-shadow: none !important;  font-size: 1rem;  margin-bottom: 0 !important;}/* Glassmorphism Input */.glass-input, .form-control, .form-select {  background: rgba(24,24,24,0.85) !important;  border-radius: 10px !important;  border: 1px solid rgba(255,255,255,0.10) !important;  color: #f3f3f3 !important;  box-shadow: 0 1.5px 6px rgba(31,38,135,0.08);  backdrop-filter: blur(6px);  -webkit-backdrop-filter: blur(6px);  font-size: 1rem;  margin-bottom: 0 !important;  transition: background 0.2s, color 0.2s;}/* Table */.table, .clean-table, .glass-table {  background: rgba(24,24,24,0.85) !important;  border-radius: 14px;  border: none !important;  box-shadow: 0 4px 16px rgba(31, 38, 135, 0.08);  color: #f3f3f3 !important;  font-size: 1rem;  width: 100%;}.table th, .table thead {  background: rgba(40,40,40,0.95) !important;  color: #f3f3f3 !important;  border-bottom: 1px solid #222 !important;}.table td, .table th {  border: none !important;}.table-striped > tbody > tr:nth-of-type(odd) {  background-color: rgba(30,30,30,0.85) !important;}/* Glassmorphism Table */.glass-table, .table {  background: rgba(24,24,24,0.85) !important;  border-radius: 14px;  border: 1px solid rgba(255,255,255,0.10) !important;  box-shadow: 0 4px 16px rgba(31,38,135,0.10);  backdrop-filter: blur(8px);  -webkit-backdrop-filter: blur(8px);  color: #f3f3f3 !important;  font-size: 1rem;  width: 100%;}/* Action Buttons */.btn-edit {  background: #228be6 !important;  color: #fff !important;}
+.btn-delete {
+  background: #fa5252 !important;
+  color: #fff !important;
+}
+.btn-add {
+  background: #3b5bdb !important;
+  color: #fff !important;
+}
+
+/* Glassmorphism Button */
+.glass-btn, .btn, button {
+  background: rgba(24,24,24,0.85) !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(255,255,255,0.10) !important;
+  color: #fff !important;
+  box-shadow: 0 2px 8px rgba(31,38,135,0.08);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  font-weight: 700;
+  padding: 0.6rem 2.2rem;
+  margin: 0 0.2rem;
+  font-size: 1.1rem;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.glass-btn:hover, .btn:hover, button:hover {
+  background: rgba(40,40,40,0.95) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 16px rgba(31,38,135,0.15);
+}
+
+/* Progress bar */
+.progress, .progress-bar {
+  border-radius: 8px !important;
+  background: #222 !important;
+  color: #f3f3f3 !important;
+  box-shadow: none !important;
+}
+
+/* Main card text color and size */
+.glass-card, .colored-card, .neu-card {
+  color: #fff !important;
+  font-size: 1.13rem; /* Adjust as needed */
+}
+
+/* Headings */
+.glass-card h1, .glass-card h2, .glass-card h3, .glass-card h4, .glass-card h5,
+.colored-card h1, .colored-card h2, .colored-card h3, .colored-card h4, .colored-card h5,
+.neu-card h1, .neu-card h2, .neu-card h3, .neu-card h4, .neu-card h5 {
+  color: #fff !important;
+  font-size: 2rem; /* Adjust as needed */
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Table text color */
+.table, .glass-table, .neu-table {
+  color: #fff !important;
+  font-size: 1.05rem; /* Adjust as needed */
+}
+
+/* Form alignment fix */
+.glass-card form, .clean-card form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.glass-card form > *, .clean-card form > * {
+  margin-bottom: 0 !important;
+}
+
+/* Responsive container/card */
+.glass-card, .colored-card, .neu-card {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Responsive forms */
+form, .txn-form-row, .nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+form > *, .txn-form-row > *, .nav-row > * {
+  flex: 1 1 180px;
+  min-width: 120px;
+}
+
+/* Responsive tables */
+.table, .glass-table, .neu-table {
+  width: 100%;
+  min-width: 600px;
+  overflow-x: auto;
+  display: block;
+}
+
+/* Responsive buttons and inputs */
+.btn, .glass-btn, .neu-btn, .form-control, .form-select, .glass-input {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .glass-card, .colored-card, .neu-card {
+    padding: 1rem !important;
+    margin: 0.5rem !important;
+  }
+  form, .txn-form-row, .nav-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  form > *, .txn-form-row > *, .nav-row > * {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .table, .glass-table, .neu-table {
+    font-size: 0.95rem;
+    min-width: 400px;
+  }
+  .btn, .glass-btn, .neu-btn, .form-control, .form-select, .glass-input {
+    width: 100% !important;
+    margin-bottom: 0.5rem;
+  }
+  .navbar .container, .navbar-brand, .brand-modern {
+    flex-direction: column !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+}
+
+/* Bottom navigation bar styles */
+.bottom-nav, .mobile-nav, .navbar-bottom {
+  background: #2563eb !important; /* Blue */
+  color: #fff !important;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.8rem 0.5rem;
+  font-size: 1.1rem;
+  border-top: 1px solid #333;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 1000;
+}
+
+.bottom-nav a, .mobile-nav a, .navbar-bottom a,
+.bottom-nav span, .mobile-nav span, .navbar-bottom span {
+  color: #fff !important;
+  text-decoration: none;
+  font-size: 1.08rem;
+  padding: 0.5rem 0.8rem;
+  flex: 1 1 0;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Highlight active nav item */
+.bottom-nav .active, .mobile-nav .active, .navbar-bottom .active {
+  color: #2563eb !important;
+  font-weight: 700;
+  border-bottom: 2px solid #2563eb;
+}
+
+/* Increase padding for cards on mobile */
+@media (max-width: 600px) {
+  .glass-card, .colored-card, .neu-card {
+    padding: 1.5rem !important;
+    margin: 0.7rem !important;
+  }
+  .bottom-nav, .mobile-nav, .navbar-bottom {
+    font-size: 1.15rem;
+    padding: 1rem 0.5rem;
+  }
+}
+
+/* Action buttons spacing */
+.btn, .glass-btn, .neu-btn, button {
+  margin: 0.25rem 0.25rem 0.25rem 0 !important;
+}
+
+.action-btns, .table-actions, .btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .btn, .glass-btn, .neu-btn, button {
+    width: 100% !important;
+    margin-bottom: 0.5rem !important;
+    font-size: 1.08rem !important;
+  }
+  .action-btns, .table-actions, .btn-group {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+.goals-table-header {
+  background: #fff !important;
+  color: #181818 !important;
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+}

@@ -1,0 +1,18 @@
+1. Budgets vs. Transactions
+Budget Tracking: Compare the sum of transactions in each category to the set budget for that category. Show progress bars or alerts when a user is close to or over budget.
+Spending Analysis: Visualize how actual spending (from transactions) aligns with planned budgets.
+2. Goals vs. Transactions
+Goal Funding: Allow users to assign specific transactions (like transfers or savings) toward a goal’s progress.
+Automatic Progress: Calculate goal progress based on transactions tagged as “savings” or linked to a goal.
+Goal Suggestions: Suggest saving more or adjusting goals based on recent spending patterns.
+3. Budgets vs. Goals
+Budget for Goals: Allow users to allocate a portion of their budget toward specific savings goals.
+Goal Impact: Show how achieving or missing a budget affects the timeline or achievability of a goal.
+4. Unified Dashboard
+Overview: Show a dashboard that summarizes total spending, budget status, and goal progress in one place.
+Insights: Provide insights like “You are on track to reach your vacation goal if you keep your food spending under budget.”
+5. Alerts & Recommendations
+Overspending Alerts: Notify users if their transactions are causing them to exceed their budget, which may delay their goals.
+Goal Progress Alerts: Notify users when a goal is close to being achieved or at risk due to overspending.
+Let me know which of these correlations you want to implement, or if you have other ideas!
+This will help design the data structure and UI for maximum usefulness.
